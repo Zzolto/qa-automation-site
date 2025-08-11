@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QA Automation Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <h1>QA Automation Engineer</h1>
+    <p>Automating quality assurance to accelerate delivery and ensure reliability.</p>
+    <nav class="navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a QA automation engineer passionate about building reliable and scalable test automation suites. My experience spans web, mobile and API testing using modern tools like Selenium, Playwright, Appium and Cypress. I enjoy working closely with development teams to integrate automated tests into continuous integration/continuous deployment (CI/CD) pipelines.
+      </p>
+    </section>
+
+    <section id="skills" class="alt-background">
+      <h2>Skills</h2>
+      <ul>
+        <li>Selenium WebDriver, Playwright, Cypress, Appium</li>
+        <li>Programming languages: Java, JavaScript, Python</li>
+        <li>Test frameworks: JUnit, Mocha, Jest, pytest</li>
+        <li>CI/CD: Jenkins, GitHub Actions, Azure DevOps</li>
+        <li>Version control: Git</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Automated Test Suite for E-commerce Platform</h3>
+        <p>
+          Built an extensive Selenium-based regression suite for a global e-commerce platform. The suite reduced manual testing time by 80% and was integrated into a Jenkins pipeline to run on every pull request.
+        </p>
+      </div>
+      <div class="project">
+        <h3>CI/CD Pipeline with Playwright</h3>
+        <p>
+          Designed and implemented an end-to-end testing pipeline using Playwright and GitHub Actions. The pipeline validates functionality across multiple browsers and devices as part of the release cycle.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Mobile App Automation</h3>
+        <p>
+          Developed a suite of Appium tests for a fintech mobile application, covering core user flows and critical edge cases on both iOS and Android. Integrated tests into the CI process using Azure DevOps.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="alt-background">
+      <h2>Contact</h2>
+      <p>If you would like to discuss QA automation projects or opportunities, feel free to reach out via email or LinkedIn.</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:example@example.com">example@example.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com" target="_blank">linkedin.com/in/username</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> QA Automation Engineer. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Update the copyright year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
